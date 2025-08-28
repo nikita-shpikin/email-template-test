@@ -1,9 +1,257 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ru">
 	<head>
 		<meta charset="UTF-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-		<title>Document</title>
+		<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+		<title>email-template-test</title>
+
+		<style>
+			body {
+				margin: 0;
+				padding: 0;
+				background-color: #f4f4f4;
+			}
+			@media only screen and (max-width: 600px) {
+				.container {
+					width: 100% !important;
+				}
+				.responsive-img {
+					width: 100% !important;
+					height: auto !important;
+				}
+				.mobile-hidden {
+					display: none !important;
+				}
+				.two-columns {
+					display: block !important;
+				}
+				.two-columns td {
+					width: 100% !important;
+					display: block !important;
+				}
+			}
+			@media screen {
+				@font-face {
+					font-family: 'Lab Grotesque';
+					src: url('https://res.cloudinary.com/ddh3lr9ho/raw/upload/v1756390247/LabGrotesque-Regular_jmjfzs.woff2')
+							format('woff2'),
+						url('https://res.cloudinary.com/ddh3lr9ho/raw/upload/v1756390244/LabGrotesque-Regular_u5gyb0.woff')
+							format('woff');
+					font-weight: 400;
+					font-style: normal;
+				}
+				@font-face {
+					font-family: 'Lab Grotesque';
+					src: url('https://res.cloudinary.com/ddh3lr9ho/raw/upload/v1756390244/LabGrotesque-Bold_jkaklf.woff2')
+							format('woff2'),
+						url('https://res.cloudinary.com/ddh3lr9ho/raw/upload/v1756390244/LabGrotesque-Bold_iudp0o.woff')
+							format('woff');
+					font-weight: 700;
+					font-style: normal;
+				}
+				@font-face {
+					font-family: 'Lab Grotesque';
+					src: url('https://res.cloudinary.com/ddh3lr9ho/raw/upload/v1756390243/LabGrotesque-Black_esfqna.woff2')
+							format('woff2'),
+						url('https://res.cloudinary.com/ddh3lr9ho/raw/upload/v1756390243/LabGrotesque-Black_xgy1yh.woff')
+							format('woff');
+					font-weight: 900;
+					font-style: normal;
+				}
+			}
+		</style>
 	</head>
-	<body></body>
+
+	<body style="margin: 0; padding: 0; background-color: #f4f4f4">
+		<table
+			role="presentation"
+			cellpadding="0"
+			cellspacing="0"
+			border="0"
+			width="100%"
+		>
+			<tr>
+				<td align="center" style="background-color: #f4f4f4">
+					<!-- Контейнер -->
+					<table
+						role="presentation"
+						cellpadding="0"
+						cellspacing="0"
+						border="0"
+						width="600"
+						class="container"
+						style="
+							background-color: #ffffff;
+							margin: 20px auto;
+							border-radius: 6px;
+							overflow: hidden;
+						"
+					>
+						<!-- Шапка -->
+						<tr>
+							<td
+								align="center"
+								style="
+									padding: 20px;
+									background-color: #2a2a2a;
+									color: #ffffff;
+									font-family: Arial, sans-serif;
+									font-size: 24px;
+									font-weight: bold;
+								"
+							>
+								Название компании
+							</td>
+						</tr>
+
+						<!-- Баннер -->
+						<tr>
+							<td align="center">
+								<img
+									src="./images/banner.jpg"
+									alt="Баннер"
+									width="600"
+									class="responsive-img"
+									style="
+										display: block;
+										width: 100%;
+										max-width: 600px;
+										border: 0;
+									"
+								/>
+							</td>
+						</tr>
+
+						<!-- Текстовый блок -->
+						<tr>
+							<td
+								style="
+									padding: 20px;
+									font-family: Arial, sans-serif;
+									font-size: 16px;
+									line-height: 1.5;
+									color: #333333;
+								"
+							>
+								<h1 style="margin: 0 0 10px; font-size: 20px">Здравствуйте!</h1>
+								<p style="margin: 0 0 15px">
+									Это современный адаптивный шаблон для email‑рассылок. Он
+									полностью построен на таблицах и работает в большинстве
+									почтовых клиентов.
+								</p>
+							</td>
+						</tr>
+
+						<!-- Кнопка -->
+						<tr>
+							<td align="center" style="padding: 20px">
+								<a
+									href="#"
+									style="
+										background-color: #007bff;
+										color: #ffffff;
+										padding: 12px 24px;
+										text-decoration: none;
+										font-family: Arial, sans-serif;
+										font-size: 16px;
+										border-radius: 4px;
+										display: inline-block;
+									"
+									>Перейти</a
+								>
+							</td>
+						</tr>
+
+						<!-- Две колонки -->
+						<tr>
+							<td style="padding: 20px">
+								<table
+									role="presentation"
+									width="100%"
+									cellpadding="0"
+									cellspacing="0"
+									border="0"
+									class="two-columns"
+								>
+									<tr>
+										<td width="50%" valign="top" style="padding: 10px">
+											<img
+												src="./images/kaftan.png"
+												alt="Изображение 1"
+												width="260"
+												class="responsive-img"
+												style="
+													display: block;
+													width: 100%;
+													max-width: 260px;
+													border: 0;
+												"
+											/>
+											<p
+												style="
+													font-family: Arial, sans-serif;
+													font-size: 14px;
+													color: #333333;
+													margin-top: 10px;
+												"
+											>
+												Описание первого блока текста. Можно вставить сюда любое
+												промо‑сообщение.
+											</p>
+										</td>
+										<td width="50%" valign="top" style="padding: 10px">
+											<img
+												src="./images/minaku.png"
+												alt="Изображение 2"
+												width="260"
+												class="responsive-img"
+												style="
+													display: block;
+													width: 100%;
+													max-width: 260px;
+													border: 0;
+												"
+											/>
+											<p
+												style="
+													font-family: Arial, sans-serif;
+													font-size: 14px;
+													color: #333333;
+													margin-top: 10px;
+												"
+											>
+												Описание второго блока текста. Можно вставить сюда
+												дополнительную информацию.
+											</p>
+										</td>
+									</tr>
+								</table>
+							</td>
+						</tr>
+
+						<!-- Подвал -->
+						<tr>
+							<td
+								style="
+									padding: 15px;
+									background-color: #2a2a2a;
+									color: #aaaaaa;
+									font-family: Arial, sans-serif;
+									font-size: 12px;
+									text-align: center;
+								"
+							>
+								© 2025 Ваша компания. Все права защищены.<br />
+								<a href="#" style="color: #aaaaaa; text-decoration: underline"
+									>Отписаться</a
+								>
+							</td>
+						</tr>
+					</table>
+				</td>
+			</tr>
+		</table>
+	</body>
 </html>
