@@ -8,11 +8,43 @@
 		<title>email-template-test</title>
 
 		<style>
+			@font-face {
+				font-family: 'Lab Grotesque';
+				src: url('https://res.cloudinary.com/ddh3lr9ho/raw/upload/v1756390247/LabGrotesque-Regular_jmjfzs.woff2')
+						format('woff2'),
+					url('https://res.cloudinary.com/ddh3lr9ho/raw/upload/v1756390244/LabGrotesque-Regular_u5gyb0.woff')
+						format('woff');
+				font-weight: 400;
+				font-style: normal;
+			}
+			@font-face {
+				font-family: 'Lab Grotesque';
+				src: url('https://res.cloudinary.com/ddh3lr9ho/raw/upload/v1756390244/LabGrotesque-Bold_jkaklf.woff2')
+						format('woff2'),
+					url('https://res.cloudinary.com/ddh3lr9ho/raw/upload/v1756390244/LabGrotesque-Bold_iudp0o.woff')
+						format('woff');
+				font-weight: 700;
+				font-style: normal;
+			}
+			@font-face {
+				font-family: 'Lab Grotesque';
+				src: url('https://res.cloudinary.com/ddh3lr9ho/raw/upload/v1756390243/LabGrotesque-Black_esfqna.woff2')
+						format('woff2'),
+					url('https://res.cloudinary.com/ddh3lr9ho/raw/upload/v1756390243/LabGrotesque-Black_xgy1yh.woff')
+						format('woff');
+				font-weight: 900;
+				font-style: normal;
+			}
+
 			body {
 				margin: 0;
 				padding: 0;
 				background-color: #f4f4f4;
 			}
+			p {
+				margin: 0;
+			}
+
 			@media only screen and (max-width: 600px) {
 				.container {
 					width: 100% !important;
@@ -24,41 +56,33 @@
 				.mobile-hidden {
 					display: none !important;
 				}
-				.two-columns {
-					display: block !important;
-				}
-				.two-columns td {
+				.mobile-full {
 					width: 100% !important;
+				}
+				.link-column {
 					display: block !important;
+					width: 100% !important;
+					max-width: 100% !important;
+					text-align: center !important;
 				}
-			}
-			@media screen {
-				@font-face {
-					font-family: 'Lab Grotesque';
-					src: url('https://res.cloudinary.com/ddh3lr9ho/raw/upload/v1756390247/LabGrotesque-Regular_jmjfzs.woff2')
-							format('woff2'),
-						url('https://res.cloudinary.com/ddh3lr9ho/raw/upload/v1756390244/LabGrotesque-Regular_u5gyb0.woff')
-							format('woff');
-					font-weight: 400;
-					font-style: normal;
+				.link__img {
+					display: inline-block !important;
 				}
-				@font-face {
-					font-family: 'Lab Grotesque';
-					src: url('https://res.cloudinary.com/ddh3lr9ho/raw/upload/v1756390244/LabGrotesque-Bold_jkaklf.woff2')
-							format('woff2'),
-						url('https://res.cloudinary.com/ddh3lr9ho/raw/upload/v1756390244/LabGrotesque-Bold_iudp0o.woff')
-							format('woff');
-					font-weight: 700;
-					font-style: normal;
+				.link__item {
+					padding: 9px !important;
 				}
-				@font-face {
-					font-family: 'Lab Grotesque';
-					src: url('https://res.cloudinary.com/ddh3lr9ho/raw/upload/v1756390243/LabGrotesque-Black_esfqna.woff2')
-							format('woff2'),
-						url('https://res.cloudinary.com/ddh3lr9ho/raw/upload/v1756390243/LabGrotesque-Black_xgy1yh.woff')
-							format('woff');
-					font-weight: 900;
-					font-style: normal;
+
+				.info-col {
+					margin: 0 auto;
+					padding: 20px 0;
+					display: block !important;
+					width: 260px !important;
+					max-width: 100% !important;
+				}
+
+				.text__date {
+					text-align: center !important;
+					padding: 10px !important;
 				}
 			}
 		</style>
@@ -85,145 +109,77 @@
 						style="
 							background-color: #ffffff;
 							margin: 20px auto;
-							border-radius: 6px;
 							overflow: hidden;
 						"
 					>
-						<!-- Шапка -->
-						<tr>
-							<td
-								align="center"
-								style="
-									padding: 20px;
-									background-color: #2a2a2a;
-									color: #ffffff;
-									font-family: Arial, sans-serif;
-									font-size: 24px;
-									font-weight: bold;
-								"
-							>
-								Название компании
-							</td>
-						</tr>
-
 						<!-- Баннер -->
 						<tr>
-							<td align="center">
-								<img
-									src="./images/banner.jpg"
-									alt="Баннер"
-									width="600"
-									class="responsive-img"
-									style="
-										display: block;
-										width: 100%;
-										max-width: 600px;
-										border: 0;
-									"
-								/>
-							</td>
-						</tr>
-
-						<!-- Текстовый блок -->
-						<tr>
 							<td
+								width="100%"
+								align="center"
 								style="
-									padding: 20px;
-									font-family: Arial, sans-serif;
-									font-size: 16px;
-									line-height: 1.5;
-									color: #333333;
+									background-image: url('https://res.cloudinary.com/ddh3lr9ho/image/upload/v1756399920/banner_xksulz.jpg');
+									background-repeat: no-repeat;
 								"
+								background="https://res.cloudinary.com/ddh3lr9ho/image/upload/v1756399920/banner_xksulz.jpg"
 							>
-								<h1 style="margin: 0 0 10px; font-size: 20px">Здравствуйте!</h1>
-								<p style="margin: 0 0 15px">
-									Это современный адаптивный шаблон для email‑рассылок. Он
-									полностью построен на таблицах и работает в большинстве
-									почтовых клиентов.
-								</p>
-							</td>
-						</tr>
-
-						<!-- Кнопка -->
-						<tr>
-							<td align="center" style="padding: 20px">
-								<a
-									href="#"
-									style="
-										background-color: #007bff;
-										color: #ffffff;
-										padding: 12px 24px;
-										text-decoration: none;
-										font-family: Arial, sans-serif;
-										font-size: 16px;
-										border-radius: 4px;
-										display: inline-block;
-									"
-									>Перейти</a
-								>
-							</td>
-						</tr>
-
-						<!-- Две колонки -->
-						<tr>
-							<td style="padding: 20px">
 								<table
-									role="presentation"
-									width="100%"
+									width="38%"
+									align="right"
+									border="0"
 									cellpadding="0"
 									cellspacing="0"
-									border="0"
-									class="two-columns"
+									style="
+										border-spacing: 0;
+										background: rgba(255, 255, 255, 0.8);
+									"
+									class="mobile-full"
 								>
 									<tr>
-										<td width="50%" valign="top" style="padding: 10px">
-											<img
-												src="./images/kaftan.png"
-												alt="Изображение 1"
-												width="260"
-												class="responsive-img"
-												style="
-													display: block;
-													width: 100%;
-													max-width: 260px;
-													border: 0;
-												"
-											/>
+										<td
+											align="center"
+											style="
+												padding: 80px 5px;
+												font-family: 'Lab Grotesque', Arial, sans-serif;
+												color: #000000;
+												text-align: center;
+											"
+										>
 											<p
 												style="
-													font-family: Arial, sans-serif;
-													font-size: 14px;
-													color: #333333;
-													margin-top: 10px;
+													font-style: normal;
+													font-weight: 700;
+													font-size: 26px;
+													line-height: 31px;
 												"
 											>
-												Описание первого блока текста. Можно вставить сюда любое
-												промо‑сообщение.
+												Приглашаем на выставку <br />CJF – ДЕТСКАЯ МОДА-2022
 											</p>
-										</td>
-										<td width="50%" valign="top" style="padding: 10px">
-											<img
-												src="./images/minaku.png"
-												alt="Изображение 2"
-												width="260"
-												class="responsive-img"
-												style="
-													display: block;
-													width: 100%;
-													max-width: 260px;
-													border: 0;
-												"
-											/>
 											<p
 												style="
-													font-family: Arial, sans-serif;
-													font-size: 14px;
-													color: #333333;
-													margin-top: 10px;
+													margin: 25px 0;
+
+													font-style: normal;
+													font-weight: 400;
+													font-size: 20px;
+													line-height: 24px;
 												"
 											>
-												Описание второго блока текста. Можно вставить сюда
-												дополнительную информацию.
+												Эксклюзивные <br />
+												новинки детской <br />
+												одежды
+											</p>
+											<p
+												style="
+													font-style: normal;
+													font-weight: 400;
+													font-size: 20px;
+													line-height: 24px;
+												"
+											>
+												27–30 сентября
+												<br />
+												Москва, Экспоцентр
 											</p>
 										</td>
 									</tr>
@@ -231,22 +187,366 @@
 							</td>
 						</tr>
 
+						<!-- Ссылки -->
+						<tr>
+							<td align="center">
+								<table
+									width="100%"
+									role="presentation"
+									cellpadding="0"
+									cellspacing="0"
+									border="0"
+									style="padding: 12px 16px"
+								>
+									<tr>
+										<td width="25%" class="link-column" align="left">
+											<a
+												href="https://www.sima-land.ru/trademark/minaku/detskaya-odezhda/"
+												target="_blank"
+											>
+												<img
+													src="https://res.cloudinary.com/ddh3lr9ho/image/upload/v1756401879/minaku_hzz042.png"
+													alt="Alt 1"
+													width="119"
+													height="34"
+													style="display: block; height: auto"
+													class="link__img"
+													border="0"
+												/>
+											</a>
+										</td>
+										<td width="25%" class="link-column" align="left">
+											<a
+												href="https://www.sima-land.ru/trademark/kroshka-ya/odezhda-i-obuv/"
+												target="_blank"
+											>
+												<img
+													src="https://res.cloudinary.com/ddh3lr9ho/image/upload/v1756401879/kroshka_v5qms0.png"
+													alt="Alt 2"
+													width="123"
+													height="32"
+													style="display: block; height: auto"
+													class="link__img"
+													border="0"
+												/>
+											</a>
+										</td>
+										<td width="25%" class="link-column" align="left">
+											<a
+												href="https://www.sima-land.ru/trademark/kaftan/detskaya-odezhda/"
+												target="_blank"
+											>
+												<img
+													src="https://res.cloudinary.com/ddh3lr9ho/image/upload/v1756401879/kaftan_ekggrq.png"
+													alt="Alt 3"
+													width="123"
+													height="26"
+													style="display: block; height: auto"
+													class="link__img"
+													border="0"
+												/>
+											</a>
+										</td>
+										<td width="25%" class="link-column">
+											<a
+												href="https://www.sima-land.ru/tovary-s-lyubimymi-geroyami/odezhda-obuv-i-aksessuary/"
+												target="_blank"
+												style="
+													display: block;
+													font-family: 'Lab Grotesque', Arial, sans-serif;
+													font-style: normal;
+													font-weight: 900;
+													font-size: 24px;
+													line-height: 90%;
+													text-align: center;
+													color: #212121;
+													text-decoration: none;
+												"
+											>
+												Любимые <br />
+												герои</a
+											>
+										</td>
+									</tr>
+								</table>
+							</td>
+						</tr>
+
+						<!-- Текст -->
+						<tr>
+							<td
+								align="center"
+								class="text__date"
+								style="
+									padding: 0 46px 0 16px;
+									font-family: 'Arial', sans-serif;
+									font-size: 18px;
+									line-height: 21px;
+									color: #212121;
+									text-align: left;
+									padding-bottom: 5px;
+								"
+							>
+								С 27 по 30 сентября в Москве пройдёт международная выставка «CJF
+								– ДЕТСКАЯ МОДА-2022. ОСЕНЬ». Мы представим новые коллекции
+								детской одежды собственных торговых марок.
+							</td>
+						</tr>
+
+						<!-- Ссылка внизу -->
+						<tr>
+							<td
+								align="left"
+								style="
+									font-family: 'Arial', sans-serif;
+									font-size: 24px;
+									line-height: 28px;
+								"
+							>
+								<a
+									href="https://www.cjf-expo.ru/ "
+									target="_blank"
+									class="link__item"
+									style="
+										padding: 9px 16px 9px;
+										text-decoration: none;
+										display: block;
+										background: #f298db;
+										font-style: normal;
+										font-weight: 700;
+										color: #ffffff;
+									"
+								>
+									Что будет на выставке
+								</a>
+							</td>
+						</tr>
+
+						<!-- Info -->
+						<tr>
+							<td align="center">
+								<table
+									width="100%"
+									role="presentation"
+									cellpadding="0"
+									cellspacing="0"
+									border="0"
+								>
+									<tr>
+										<!-- Левая колонка: GIF -->
+										<td
+											class="info-col"
+											valign="top"
+											style="width: 50%; padding: 20px 16px"
+											align="center"
+										>
+											<img
+												src="https://res.cloudinary.com/ddh3lr9ho/image/upload/v1756394696/slide_telejs.gif"
+												alt="Demo GIF"
+												width="276"
+												style="
+													display: block;
+													width: 100%;
+													max-width: 100%;
+													height: auto;
+													border: 0;
+												"
+											/>
+										</td>
+										<!-- Правая колонка: Текст -->
+										<td
+											class="info-col"
+											valign="top"
+											style="
+												width: 50%;
+												padding: 20px 16px;
+												font-family: 'Arial', sans-serif;
+												font-style: normal;
+												font-weight: 400;
+												font-size: 16px;
+												line-height: 18px;
+												color: #212121;
+												vertical-align: middle;
+											"
+										>
+											Мы покажем новинки 2022–23 гг. торговых марок
+											<a
+												href="https://www.sima-land.ru/trademark/minaku/detskaya-odezhda/"
+												target="_blank"
+												style="color: #212121"
+												>MINAKU</a
+											>,
+											<a
+												href="https://www.sima-land.ru/trademark/kaftan/detskaya-odezhda/"
+												target="_blank"
+												style="color: #212121"
+												>KAFTAN</a
+											>
+											и
+											<a
+												href="https://www.sima-land.ru/trademark/kroshka-ya/odezhda-i-obuv/"
+												target="_blank"
+												style="color: #212121"
+												>«Крошка Я»</a
+											>.
+											<br />
+											<br />
+											Вас ждут повседневная, спортивная, школьная, праздничная,
+											домашняя одежда и чулочно-носочные изделия, а также
+											лицензионные коллекции для детей от 0 до 14 лет.
+										</td>
+									</tr>
+								</table>
+							</td>
+						</tr>
+
+						<!-- Ссылка внизу -->
+						<tr>
+							<td
+								align="left"
+								style="
+									font-family: Arial, sans-serif;
+									font-size: 24px;
+									line-height: 28px;
+								"
+							>
+								<a
+									href="https://www.cjf-expo.ru/ "
+									target="_blank"
+									class="link__item"
+									style="
+										padding: 9px 16px 9px;
+										text-decoration: none;
+										display: block;
+										background: #f298db;
+										font-style: normal;
+										font-weight: 700;
+
+										color: #ffffff;
+									"
+								>
+									Как попасть на выставку
+								</a>
+							</td>
+						</tr>
+
+						<!-- Текст -->
+						<tr>
+							<td
+								align="center"
+								style="padding: 22px 16px 28px; text-align: left"
+							>
+								<ol
+									style="
+										margin: 0;
+										padding: 0 0 0 20px;
+										font-family: Arial, sans-serif;
+										font-style: normal;
+										font-weight: 400;
+										font-size: 16px;
+										line-height: 18px;
+										color: #212121;
+									"
+								>
+									<li>Пройти онлайн-регистрацию на сайте выставки.</li>
+									<li>
+										С 27 по 30 сентября приехать по адресу: <br />
+										г. Москва, Краснопресненская набережная, 14, Экспоцентр.
+									</li>
+								</ol>
+
+								<p
+									style="
+										padding: 12px 0 8px;
+										font-family: Arial, sans-serif;
+										font-style: normal;
+										font-weight: 400;
+										font-size: 16px;
+										line-height: 18px;
+										color: #212121;
+									"
+								>
+									Ждём вас в павильоне № 7, зал 2, стенд 72С50.
+								</p>
+
+								<p
+									style="
+										font-family: Arial, sans-serif;
+										font-style: normal;
+										font-size: 16px;
+										line-height: 18px;
+										font-weight: 400;
+										color: #212121;
+									"
+								>
+									<span style="font-weight: 700"> Часы работы выставки: </span>
+									<br />
+									27–29 сентября с 10:00 до 18:00;
+									<br />
+									30 сентября с 10:00 до 16:00.
+								</p>
+							</td>
+						</tr>
+
+						<!-- Карта -->
+						<tr>
+							<td align="center">
+								<a href="https://yandex.ru/maps/-/CDckiYpB" target="_blank">
+									<img
+										src="https://res.cloudinary.com/ddh3lr9ho/image/upload/v1756407015/map_irlhzc.jpg"
+										alt="Открыть карту на Яндекс.Картах"
+										style="
+											display: block;
+											width: 100%;
+											max-width: 600px;
+											height: auto;
+											border: 0;
+										"
+									/>
+								</a>
+							</td>
+						</tr>
+
+						<!-- Кнопка -->
+						<tr>
+							<td align="center" style="padding: 40px 10px 28px">
+								<a
+									href="https://www.cjf-expo.ru/ru/visitors/ticket/?step=step1"
+									target="_blank"
+									style="
+										padding: 8px 20px;
+										text-decoration: none;
+										background: #1f84db;
+										border-radius: 4px;
+										font-family: 'Arial';
+										font-style: normal;
+										font-weight: 700;
+										font-size: 16px;
+										line-height: 24px;
+										color: #ffffff;
+										display: inline-block;
+									"
+									>Зарегистрироваться</a
+								>
+							</td>
+						</tr>
+
 						<!-- Подвал -->
 						<tr>
 							<td
 								style="
-									padding: 15px;
-									background-color: #2a2a2a;
-									color: #aaaaaa;
-									font-family: Arial, sans-serif;
-									font-size: 12px;
+									padding: 20px;
+									background: #f298db;
+									font-family: 'Arial';
+									font-style: normal;
+									font-weight: 700;
+									font-size: 24px;
+									line-height: 28px;
+									color: #ffffff;
 									text-align: center;
 								"
 							>
-								© 2025 Ваша компания. Все права защищены.<br />
-								<a href="#" style="color: #aaaaaa; text-decoration: underline"
-									>Отписаться</a
-								>
+								Будем рады встрече с вами!
 							</td>
 						</tr>
 					</table>
